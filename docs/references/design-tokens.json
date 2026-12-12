@@ -1,0 +1,41 @@
+{
+  "colors": {
+    "midnight": "#0B1423",
+    "slate": "#233B50",
+    "scientific": "#77B6CD",
+    "ice": "#D7E8ED",
+    "offWhite": "#F5F6F8",
+    "card": "#142235",
+    "border": "#334155",
+    "muted": "#BAC7D8",
+    "eyebrow": "#8CBED1",
+    "node": "#BAE5F1",
+    "white": "#FFFFFF",
+    "outline": "#64748B"
+  },
+  "spacing": [
+    4,
+    8,
+    12,
+    16,
+    24,
+    32,
+    48,
+    64,
+    96,
+    128
+  ],
+  "radius": {
+    "button": 8,
+    "card": 12
+  },
+  "maxWidth": 1240,
+  "fonts": {
+    "heading": "Manrope, system-ui, sans-serif",
+    "body": "Inter, system-ui, sans-serif"
+  },
+  "motionMs": [
+    150,
+    250
+  ]
+}

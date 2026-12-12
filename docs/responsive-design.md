@@ -1,0 +1,5 @@
+# Responsive design
+
+Mobile-first; support 320px to ultrawide, without horizontal overflow. Suggested breakpoints 480, 640, 768, 1024, 1280, 1536px. Use container widths and fluid type. Header collapses when links no longer fit; mobile menu has accessible toggle, Escape, focus management and no scroll trap. Buttons wrap/stack naturally. Hero artwork must not obscure text. Six tiles: 1 column narrow, 2 on larger phones/tablets, 3 on desktop; use 1 if needed for text. Seven-stage approach vertical on mobile, grouped or horizontally laid out only if readable. Founder profiles stack then 3 columns. No fixed-height text containers.
+
+Touch targets aim 44×44 CSS px; hover never required. Support zoom to 200% and reflow at 320 CSS px, keyboard, high contrast and reduced motion. Test portrait and landscape. Target modern Chrome, Safari, Firefox, Edge; Playwright engines are proxies, not proof on all physical devices. Verify actual iOS Safari and Android Chrome when available. Ultrawide content remains constrained.
